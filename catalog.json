@@ -1,7 +1,20 @@
 {
-  "categories": ["OBJECTS", "UNUSUAL", "SUPERHEROS", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936049315,
+  "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
+  "lastUpdated": 1795936293951,
   "packs": [
+    {
+      "category": "SUPERHEROS",
+      "coverUrl": "",
+      "createdAt": 1795936292889,
+      "description": "Unleash ultimate superhero power on your aesthetic home screen widgets today.",
+      "id": "hulk",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk",
+      "stickers": [],
+      "stickersCount": 0,
+      "tags": ["widget", "homescreen", "aesthetic", "hulk", "superhero", "decor", "personalization"]
+    },
     {
       "category": "OBJECTS",
       "coverUrl": "",
@@ -20576,7 +20589,7 @@
       "tags": ["cat", "cute", "happy", "wave", "white"]
     }
   ],
-  "totalPacks": 48,
+  "totalPacks": 49,
   "totalStickers": 931,
   "version": 1
 }
