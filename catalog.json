@@ -1,10 +1,10 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795938047851,
+  "lastUpdated": 1795938075009,
   "packs": [
     {
       "category": "OBJECTS",
-      "coverUrl": "",
+      "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_1.png",
       "createdAt": 1795937886549,
       "description": "Transform your phone display with sleek chrome shape home screen widgets.",
       "id": "chrome_shapes",
