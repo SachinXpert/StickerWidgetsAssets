@@ -1,6 +1,6 @@
 {
   "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936469486,
+  "lastUpdated": 1795936630433,
   "packs": [
     {
       "category": "SUPERHEROS",
@@ -12,6 +12,215 @@
       "isPremium": false,
       "name": "Hulk",
       "stickers": [
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936629650,
+          "id": "hulk_9",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_9.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "angry", "green", "purple", "powerful", "comic", "superheros", "smash"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936623416,
+          "id": "hulk_8",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_8.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "hero", "monster", "rage", "illustration", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936611244,
+          "id": "hulk_7",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_7.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Lifting Rock",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "strong", "angry", "green", "rock", "hero", "powerful", "superheros", "lifting"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936605380,
+          "id": "hulk_6",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_6.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Sleeping Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "sleeping", "marvel", "hero", "tired", "green", "purple", "nap", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936597261,
+          "id": "hulk_5",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_5.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "green", "strong", "angry", "muscular", "comic", "superheros", "smash"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936592381,
+          "id": "hulk_4",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_4.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "strong", "muscular", "hero", "comic", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936587254,
+          "id": "hulk_3",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_3.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "muscle", "roar", "hero", "comic", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936578616,
+          "id": "hulk_23",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_23.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "angry", "green", "smash", "action", "comic", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936573337,
+          "id": "hulk_22",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_22.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "strong", "green", "purple", "hero", "muscular", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936566714,
+          "id": "hulk_21",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_21.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "fist", "strong", "hero", "muscle", "superheros", "smash"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936554529,
+          "id": "hulk_20",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_20.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Throwing Rock",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "angry", "green", "strong", "action", "comic", "superheros", "throwing", "rock"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936547985,
+          "id": "hulk_2",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_2.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Smash Fist",
+          "packId": "hulk",
+          "tags": ["hulk", "fist", "smash", "green", "power", "strong", "angry", "comics", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936540380,
+          "id": "hulk_19",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_19.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk Rush",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "furious", "action", "strong", "comic", "superheros", "rush"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936535246,
+          "id": "hulk_18",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_18.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Thoughtful Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "sitting", "green", "purple", "muscular", "pensive", "superheros", "thoughtful"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936529700,
+          "id": "hulk_17",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_17.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "angry", "green", "strong", "smash", "action", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936523245,
+          "id": "hulk_16",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_16.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Car Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "strong", "car", "green", "angry", "action", "hero", "superheros", "smash"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936518141,
+          "id": "hulk_15",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_15.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "hero", "rage", "smash", "monster", "superheros"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936513647,
+          "id": "hulk_14",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_14.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Bush",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "green", "angry", "nature", "leaves", "powerful", "superheros", "bush"]
+        },
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936503088,
+          "id": "hulk_13",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_13.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "angry", "green", "strong", "muscular", "fighter", "hero", "superheros"]
+        },
         {
           "category": "SUPERHEROS",
           "createdAt": 1795936468849,
@@ -57,7 +266,7 @@
           "tags": ["hulk", "marvel", "hero", "green", "angry", "strong", "smash", "comic", "superheros"]
         }
       ],
-      "stickersCount": 4,
+      "stickersCount": 23,
       "tags": ["widget", "homescreen", "aesthetic", "hulk", "superhero", "decor", "personalization"]
     },
     {
@@ -10394,6 +10603,215 @@
   "stickers": [
     {
       "category": "SUPERHEROS",
+      "createdAt": 1795936629650,
+      "id": "hulk_9",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_9.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "angry", "green", "purple", "powerful", "comic", "superheros", "smash"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936623416,
+      "id": "hulk_8",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_8.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "hero", "monster", "rage", "illustration", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936611244,
+      "id": "hulk_7",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_7.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Lifting Rock",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "strong", "angry", "green", "rock", "hero", "powerful", "superheros", "lifting"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936605380,
+      "id": "hulk_6",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_6.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Sleeping Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "sleeping", "marvel", "hero", "tired", "green", "purple", "nap", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936597261,
+      "id": "hulk_5",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_5.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "green", "strong", "angry", "muscular", "comic", "superheros", "smash"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936592381,
+      "id": "hulk_4",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_4.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "strong", "muscular", "hero", "comic", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936587254,
+      "id": "hulk_3",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_3.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "muscle", "roar", "hero", "comic", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936578616,
+      "id": "hulk_23",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_23.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "angry", "green", "smash", "action", "comic", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936573337,
+      "id": "hulk_22",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_22.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "strong", "green", "purple", "hero", "muscular", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936566714,
+      "id": "hulk_21",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_21.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "fist", "strong", "hero", "muscle", "superheros", "smash"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936554529,
+      "id": "hulk_20",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_20.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Throwing Rock",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "angry", "green", "strong", "action", "comic", "superheros", "throwing", "rock"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936547985,
+      "id": "hulk_2",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_2.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Smash Fist",
+      "packId": "hulk",
+      "tags": ["hulk", "fist", "smash", "green", "power", "strong", "angry", "comics", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936540380,
+      "id": "hulk_19",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_19.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk Rush",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "furious", "action", "strong", "comic", "superheros", "rush"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936535246,
+      "id": "hulk_18",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_18.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Thoughtful Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "sitting", "green", "purple", "muscular", "pensive", "superheros", "thoughtful"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936529700,
+      "id": "hulk_17",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_17.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "angry", "green", "strong", "smash", "action", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936523245,
+      "id": "hulk_16",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_16.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Car Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "strong", "car", "green", "angry", "action", "hero", "superheros", "smash"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936518141,
+      "id": "hulk_15",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_15.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "hero", "rage", "smash", "monster", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936513647,
+      "id": "hulk_14",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_14.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Bush",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "green", "angry", "nature", "leaves", "powerful", "superheros", "bush"]
+    },
+    {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936503088,
+      "id": "hulk_13",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_13.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "angry", "green", "strong", "muscular", "fighter", "hero", "superheros"]
+    },
+    {
+      "category": "SUPERHEROS",
       "createdAt": 1795936468849,
       "id": "hulk_12",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_12.png",
@@ -20679,6 +21097,6 @@
     }
   ],
   "totalPacks": 49,
-  "totalStickers": 935,
+  "totalStickers": 954,
   "version": 1
 }
