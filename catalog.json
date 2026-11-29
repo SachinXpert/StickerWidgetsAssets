@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795938474092,
+  "lastUpdated": 1795938629322,
   "packs": [
     {
       "category": "OBJECTS",
@@ -11,8 +11,240 @@
       "isFeatured": false,
       "isPremium": false,
       "name": "Cottagecore",
-      "stickers": [],
-      "stickersCount": 0,
+      "stickers": [
+        {
+          "category": "ANIMAL",
+          "createdAt": 1795938628267,
+          "id": "cottagecore_9",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_9.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Fluffy Bunny",
+          "packId": "cottagecore",
+          "tags": ["rabbit", "cute", "fluffy", "white", "clover", "spring", "animal", "cottagecore", "bunny"]
+        },
+        {
+          "category": "ANIMAL",
+          "createdAt": 1795938621549,
+          "id": "cottagecore_8",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_8.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Sleeping Fox",
+          "packId": "cottagecore",
+          "tags": ["fox", "cute", "sleeping", "orange", "leaves", "nature", "peaceful", "fluffy", "cottagecore", "animal"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938616586,
+          "id": "cottagecore_7",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_7.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Red Mushrooms",
+          "packId": "cottagecore",
+          "tags": ["mushroom", "fungi", "red", "nature", "forest", "grass", "illustration", "cottagecore", "mushrooms"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938611319,
+          "id": "cottagecore_6",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_6.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Greenhouse Garden",
+          "packId": "cottagecore",
+          "tags": ["greenhouse", "plants", "flowers", "botanical", "green", "pots", "glass", "nature", "cottagecore", "garden"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938606116,
+          "id": "cottagecore_5",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_5.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Water Can",
+          "packId": "cottagecore",
+          "tags": ["flowers", "pink", "green", "garden", "watering", "spring", "floral", "rustic", "cottagecore", "nature", "water", "can"]
+        },
+        {
+          "category": "WEAR",
+          "createdAt": 1795938600593,
+          "id": "cottagecore_4",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_4.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Summer Straw Hat",
+          "packId": "cottagecore",
+          "tags": ["hat", "straw", "summer", "flowers", "daisy", "ribbon", "yellow", "white", "cottagecore", "wear"]
+        },
+        {
+          "category": "AUTOMOTIVE",
+          "createdAt": 1795938594669,
+          "id": "cottagecore_3",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_3.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Bicycle",
+          "packId": "cottagecore",
+          "tags": ["bicycle", "flowers", "basket", "spring", "green", "daisies", "lavender", "cute", "cottagecore", "automotive", "floral"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938589552,
+          "id": "cottagecore_21",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_21.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Windmill",
+          "packId": "cottagecore",
+          "tags": ["windmill", "flowers", "nature", "rustic", "garden", "pink", "green", "building", "cottagecore", "floral"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938580273,
+          "id": "cottagecore_20",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_20.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Wheelbarrow",
+          "packId": "cottagecore",
+          "tags": ["flowers", "wheelbarrow", "garden", "blue", "green", "daisies", "plants", "spring", "cottagecore", "nature", "floral"]
+        },
+        {
+          "category": "FOOD",
+          "createdAt": 1795938572108,
+          "id": "cottagecore_2",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_2.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Strawberry Picnic Basket",
+          "packId": "cottagecore",
+          "tags": ["basket", "strawberry", "picnic", "fruit", "red", "summer", "daisy", "sweet", "cottagecore", "food"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938565552,
+          "id": "cottagecore_19",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_19.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Botanical Herbarium",
+          "packId": "cottagecore",
+          "tags": ["flower", "book", "plant", "nature", "vintage", "green", "pink", "botanical", "cottagecore", "herbarium"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938559895,
+          "id": "cottagecore_18",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_18.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Birdhouse",
+          "packId": "cottagecore",
+          "tags": ["birdhouse", "wooden", "flowers", "pink", "green", "spring", "cute", "rustic", "cottagecore", "nature", "floral"]
+        },
+        {
+          "category": "FOOD",
+          "createdAt": 1795938553932,
+          "id": "cottagecore_17",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_17.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Honey Pot",
+          "packId": "cottagecore",
+          "tags": ["honey", "jar", "sweet", "yellow", "dipper", "flower", "comb", "cottagecore", "food", "pot"]
+        },
+        {
+          "category": "ANIMAL",
+          "createdAt": 1795938548587,
+          "id": "cottagecore_16",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_16.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Busy Bee",
+          "packId": "cottagecore",
+          "tags": ["bee", "cute", "insect", "yellow", "black", "cartoon", "flying", "happy", "cottagecore", "animal", "busy"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938542265,
+          "id": "cottagecore_15",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_15.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Daisy Rain Boots",
+          "packId": "cottagecore",
+          "tags": ["flowers", "boots", "daisies", "spring", "garden", "green", "white", "floral", "cottagecore", "nature", "daisy", "rain"]
+        },
+        {
+          "category": "FOOD",
+          "createdAt": 1795938528595,
+          "id": "cottagecore_14",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_14.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Artisan Bread Loaf",
+          "packId": "cottagecore",
+          "tags": ["bread", "food", "bakery", "slice", "brown", "rosemary", "crusty", "cottagecore", "artisan", "loaf"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795938519308,
+          "id": "cottagecore_13",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_13.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Teapot",
+          "packId": "cottagecore",
+          "tags": ["teapot", "floral", "ceramic", "pink", "vintage", "kitchen", "tea", "white", "cottagecore", "objects"]
+        },
+        {
+          "category": "FOOD",
+          "createdAt": 1795938511792,
+          "id": "cottagecore_12",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_12.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Strawberry Jam",
+          "packId": "cottagecore",
+          "tags": ["jar", "strawberry", "jam", "sweet", "red", "fruit", "delicious", "dessert", "cottagecore", "food"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938507153,
+          "id": "cottagecore_11",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_11.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Floral Bouquet",
+          "packId": "cottagecore",
+          "tags": ["flowers", "bouquet", "lavender", "daisy", "yellow", "purple", "spring", "floral", "cottagecore", "nature"]
+        },
+        {
+          "category": "ANIMAL",
+          "createdAt": 1795938502189,
+          "id": "cottagecore_10",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_10.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Bronze Snail",
+          "packId": "cottagecore",
+          "tags": ["snail", "bronze", "metallic", "nature", "cute", "brown", "golden", "sculpture", "cottagecore", "animal"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938497179,
+          "id": "cottagecore_1",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_1.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Cozy Flower Cottage",
+          "packId": "cottagecore",
+          "tags": ["house", "flowers", "cozy", "garden", "pink", "green", "cottage", "home", "cottagecore", "nature", "flower"]
+        }
+      ],
+      "stickersCount": 21,
       "tags": ["widget", "homescreen", "aesthetic", "cottagecore", "decor", "personalization", "cute"]
     },
     {
@@ -10794,6 +11026,237 @@
   ],
   "stickers": [
     {
+      "category": "ANIMAL",
+      "createdAt": 1795938628267,
+      "id": "cottagecore_9",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_9.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Fluffy Bunny",
+      "packId": "cottagecore",
+      "tags": ["rabbit", "cute", "fluffy", "white", "clover", "spring", "animal", "cottagecore", "bunny"]
+    },
+    {
+      "category": "ANIMAL",
+      "createdAt": 1795938621549,
+      "id": "cottagecore_8",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_8.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Sleeping Fox",
+      "packId": "cottagecore",
+      "tags": ["fox", "cute", "sleeping", "orange", "leaves", "nature", "peaceful", "fluffy", "cottagecore", "animal"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938616586,
+      "id": "cottagecore_7",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_7.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Red Mushrooms",
+      "packId": "cottagecore",
+      "tags": ["mushroom", "fungi", "red", "nature", "forest", "grass", "illustration", "cottagecore", "mushrooms"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938611319,
+      "id": "cottagecore_6",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_6.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Greenhouse Garden",
+      "packId": "cottagecore",
+      "tags": ["greenhouse", "plants", "flowers", "botanical", "green", "pots", "glass", "nature", "cottagecore", "garden"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938606116,
+      "id": "cottagecore_5",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_5.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Water Can",
+      "packId": "cottagecore",
+      "tags": ["flowers", "pink", "green", "garden", "watering", "spring", "floral", "rustic", "cottagecore", "nature", "water", "can"]
+    },
+    {
+      "category": "WEAR",
+      "createdAt": 1795938600593,
+      "id": "cottagecore_4",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_4.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Summer Straw Hat",
+      "packId": "cottagecore",
+      "tags": ["hat", "straw", "summer", "flowers", "daisy", "ribbon", "yellow", "white", "cottagecore", "wear"]
+    },
+    {
+      "category": "AUTOMOTIVE",
+      "createdAt": 1795938594669,
+      "id": "cottagecore_3",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_3.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Bicycle",
+      "packId": "cottagecore",
+      "tags": ["bicycle", "flowers", "basket", "spring", "green", "daisies", "lavender", "cute", "cottagecore", "automotive", "floral"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938589552,
+      "id": "cottagecore_21",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_21.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Windmill",
+      "packId": "cottagecore",
+      "tags": ["windmill", "flowers", "nature", "rustic", "garden", "pink", "green", "building", "cottagecore", "floral"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938580273,
+      "id": "cottagecore_20",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_20.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Wheelbarrow",
+      "packId": "cottagecore",
+      "tags": ["flowers", "wheelbarrow", "garden", "blue", "green", "daisies", "plants", "spring", "cottagecore", "nature", "floral"]
+    },
+    {
+      "category": "FOOD",
+      "createdAt": 1795938572108,
+      "id": "cottagecore_2",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_2.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Strawberry Picnic Basket",
+      "packId": "cottagecore",
+      "tags": ["basket", "strawberry", "picnic", "fruit", "red", "summer", "daisy", "sweet", "cottagecore", "food"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938565552,
+      "id": "cottagecore_19",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_19.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Botanical Herbarium",
+      "packId": "cottagecore",
+      "tags": ["flower", "book", "plant", "nature", "vintage", "green", "pink", "botanical", "cottagecore", "herbarium"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938559895,
+      "id": "cottagecore_18",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_18.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Birdhouse",
+      "packId": "cottagecore",
+      "tags": ["birdhouse", "wooden", "flowers", "pink", "green", "spring", "cute", "rustic", "cottagecore", "nature", "floral"]
+    },
+    {
+      "category": "FOOD",
+      "createdAt": 1795938553932,
+      "id": "cottagecore_17",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_17.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Honey Pot",
+      "packId": "cottagecore",
+      "tags": ["honey", "jar", "sweet", "yellow", "dipper", "flower", "comb", "cottagecore", "food", "pot"]
+    },
+    {
+      "category": "ANIMAL",
+      "createdAt": 1795938548587,
+      "id": "cottagecore_16",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_16.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Busy Bee",
+      "packId": "cottagecore",
+      "tags": ["bee", "cute", "insect", "yellow", "black", "cartoon", "flying", "happy", "cottagecore", "animal", "busy"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938542265,
+      "id": "cottagecore_15",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_15.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Daisy Rain Boots",
+      "packId": "cottagecore",
+      "tags": ["flowers", "boots", "daisies", "spring", "garden", "green", "white", "floral", "cottagecore", "nature", "daisy", "rain"]
+    },
+    {
+      "category": "FOOD",
+      "createdAt": 1795938528595,
+      "id": "cottagecore_14",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_14.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Artisan Bread Loaf",
+      "packId": "cottagecore",
+      "tags": ["bread", "food", "bakery", "slice", "brown", "rosemary", "crusty", "cottagecore", "artisan", "loaf"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795938519308,
+      "id": "cottagecore_13",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_13.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Teapot",
+      "packId": "cottagecore",
+      "tags": ["teapot", "floral", "ceramic", "pink", "vintage", "kitchen", "tea", "white", "cottagecore", "objects"]
+    },
+    {
+      "category": "FOOD",
+      "createdAt": 1795938511792,
+      "id": "cottagecore_12",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_12.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Strawberry Jam",
+      "packId": "cottagecore",
+      "tags": ["jar", "strawberry", "jam", "sweet", "red", "fruit", "delicious", "dessert", "cottagecore", "food"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938507153,
+      "id": "cottagecore_11",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_11.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Floral Bouquet",
+      "packId": "cottagecore",
+      "tags": ["flowers", "bouquet", "lavender", "daisy", "yellow", "purple", "spring", "floral", "cottagecore", "nature"]
+    },
+    {
+      "category": "ANIMAL",
+      "createdAt": 1795938502189,
+      "id": "cottagecore_10",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_10.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Bronze Snail",
+      "packId": "cottagecore",
+      "tags": ["snail", "bronze", "metallic", "nature", "cute", "brown", "golden", "sculpture", "cottagecore", "animal"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938497179,
+      "id": "cottagecore_1",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_1.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Cozy Flower Cottage",
+      "packId": "cottagecore",
+      "tags": ["house", "flowers", "cozy", "garden", "pink", "green", "cottage", "home", "cottagecore", "nature", "flower"]
+    },
+    {
       "category": "CUTE",
       "createdAt": 1795938047170,
       "id": "chrome_shapes_9",
@@ -21454,6 +21917,6 @@
     }
   ],
   "totalPacks": 51,
-  "totalStickers": 969,
+  "totalStickers": 990,
   "version": 1
 }
