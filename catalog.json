@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941398452,
+  "lastUpdated": 1795941409762,
   "packs": [
     {
       "category": "OBJECTS",
@@ -21043,7 +21043,7 @@
       "createdAt": 1792497644500,
       "id": "3d_emoji_18",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/stickers/3d_emoji_18.png",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": true,
       "name": "Pink Glazed Donut",
       "packId": "",
