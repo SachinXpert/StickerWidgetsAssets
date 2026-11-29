@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795938113912,
+  "lastUpdated": 1795938126456,
   "packs": [
     {
       "category": "OBJECTS",
@@ -296,7 +296,7 @@
           "id": "hulk_21",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_21.png",
           "isFeatured": false,
-          "isPremium": false,
+          "isPremium": true,
           "name": "Angry Hulk Smash",
           "packId": "hulk",
           "tags": ["hulk", "marvel", "angry", "green", "fist", "strong", "hero", "muscle", "superheros", "smash"]
@@ -11050,7 +11050,7 @@
       "id": "hulk_21",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_21.png",
       "isFeatured": false,
-      "isPremium": false,
+      "isPremium": true,
       "name": "Angry Hulk Smash",
       "packId": "hulk",
       "tags": ["hulk", "marvel", "angry", "green", "fist", "strong", "hero", "muscle", "superheros", "smash"]
