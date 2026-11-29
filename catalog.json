@@ -1,7 +1,20 @@
 {
-  "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936630433,
+  "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
+  "lastUpdated": 1795937887466,
   "packs": [
+    {
+      "category": "OBJECTS",
+      "coverUrl": "",
+      "createdAt": 1795937886549,
+      "description": "Transform your phone display with sleek chrome shape home screen widgets.",
+      "id": "chrome_shapes",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Chrome Shapes",
+      "stickers": [],
+      "stickersCount": 0,
+      "tags": ["widget", "homescreen", "chrome", "shapes", "aesthetic", "decor", "customization"]
+    },
     {
       "category": "SUPERHEROS",
       "coverUrl": "",
@@ -21096,7 +21109,7 @@
       "tags": ["cat", "cute", "happy", "wave", "white"]
     }
   ],
-  "totalPacks": 49,
+  "totalPacks": 50,
   "totalStickers": 954,
   "version": 1
 }
