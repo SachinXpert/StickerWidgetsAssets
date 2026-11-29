@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941567257,
+  "lastUpdated": 1795941583270,
   "packs": [
     {
       "category": "OBJECTS",
@@ -9846,7 +9846,7 @@
           "createdAt": 1792502098942,
           "id": "luffy_5",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/luffy/luffy_5.png",
-          "isFeatured": true,
+          "isFeatured": false,
           "isPremium": false,
           "name": "Luffy Cheering",
           "packId": "luffy",
@@ -20779,7 +20779,7 @@
       "createdAt": 1792502098942,
       "id": "luffy_5",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/luffy/luffy_5.png",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": false,
       "name": "Luffy Cheering",
       "packId": "luffy",
