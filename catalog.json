@@ -1,10 +1,10 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795938451395,
+  "lastUpdated": 1795938474092,
   "packs": [
     {
       "category": "OBJECTS",
-      "coverUrl": "",
+      "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_12.png",
       "createdAt": 1795938449912,
       "description": "Transform your phone home screen with cozy cottagecore aesthetic widget stickers.",
       "id": "cottagecore",
