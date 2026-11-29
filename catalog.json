@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941409762,
+  "lastUpdated": 1795941418987,
   "packs": [
     {
       "category": "OBJECTS",
@@ -10815,7 +10815,7 @@
           "createdAt": 1792230491851,
           "id": "blob_5",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/blob/blob_5.png",
-          "isFeatured": true,
+          "isFeatured": false,
           "isPremium": false,
           "name": "Cute Blob 5",
           "packId": "blob",
@@ -21846,7 +21846,7 @@
       "createdAt": 1792230491851,
       "id": "blob_5",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/blob/blob_5.png",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": false,
       "name": "Cute Blob 5",
       "packId": "blob",
