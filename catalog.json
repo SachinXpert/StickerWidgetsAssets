@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941204874,
+  "lastUpdated": 1795941363532,
   "packs": [
     {
       "category": "OBJECTS",
@@ -152,7 +152,7 @@
           "createdAt": 1795938628267,
           "id": "cottagecore_9",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_9.png",
-          "isFeatured": false,
+          "isFeatured": true,
           "isPremium": false,
           "name": "Fluffy Bunny",
           "packId": "cottagecore",
@@ -5341,7 +5341,7 @@
           "createdAt": 1793362400471,
           "id": "insects_12",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/insects/insects_12.png",
-          "isFeatured": false,
+          "isFeatured": true,
           "isPremium": false,
           "name": "Pink Butterfly",
           "packId": "insects",
@@ -11286,7 +11286,7 @@
       "createdAt": 1795938628267,
       "id": "cottagecore_9",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_9.png",
-      "isFeatured": false,
+      "isFeatured": true,
       "isPremium": false,
       "name": "Fluffy Bunny",
       "packId": "cottagecore",
@@ -16346,7 +16346,7 @@
       "createdAt": 1793362400471,
       "id": "insects_12",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/insects/insects_12.png",
-      "isFeatured": false,
+      "isFeatured": true,
       "isPremium": false,
       "name": "Pink Butterfly",
       "packId": "insects",
