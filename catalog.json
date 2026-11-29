@@ -1,6 +1,6 @@
 {
   "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936461840,
+  "lastUpdated": 1795936469486,
   "packs": [
     {
       "category": "SUPERHEROS",
@@ -12,6 +12,17 @@
       "isPremium": false,
       "name": "Hulk",
       "stickers": [
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936468849,
+          "id": "hulk_12",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_12.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Smashing Hulk",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "superhero", "green", "angry", "punch", "smash", "strong", "superheros", "smashing"]
+        },
         {
           "category": "SUPERHEROS",
           "createdAt": 1795936461169,
@@ -46,7 +57,7 @@
           "tags": ["hulk", "marvel", "hero", "green", "angry", "strong", "smash", "comic", "superheros"]
         }
       ],
-      "stickersCount": 3,
+      "stickersCount": 4,
       "tags": ["widget", "homescreen", "aesthetic", "hulk", "superhero", "decor", "personalization"]
     },
     {
@@ -10383,6 +10394,17 @@
   "stickers": [
     {
       "category": "SUPERHEROS",
+      "createdAt": 1795936468849,
+      "id": "hulk_12",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_12.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Smashing Hulk",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "superhero", "green", "angry", "punch", "smash", "strong", "superheros", "smashing"]
+    },
+    {
+      "category": "SUPERHEROS",
       "createdAt": 1795936461169,
       "id": "hulk_11",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_11.png",
@@ -20657,6 +20679,6 @@
     }
   ],
   "totalPacks": 49,
-  "totalStickers": 934,
+  "totalStickers": 935,
   "version": 1
 }
