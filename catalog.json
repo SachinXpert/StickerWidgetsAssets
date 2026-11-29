@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795940730525,
+  "lastUpdated": 1795940909161,
   "packs": [
     {
       "category": "OBJECTS",
@@ -11,8 +11,31 @@
       "isFeatured": false,
       "isPremium": false,
       "name": "Cute Objects",
-      "stickers": [],
-      "stickersCount": 0,
+      "stickers": [
+        {
+          "category": "CUTE",
+          "createdAt": 1795940908527,
+          "id": "cute_objects_10",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_10.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Sparkling Diamond",
+          "packId": "cute_objects",
+          "tags": ["diamond", "gem", "cute", "sparkle", "pastel", "rainbow", "happy", "shiny", "cute_objects", "objects", "sparkling"]
+        },
+        {
+          "category": "CUTE",
+          "createdAt": 1795940878809,
+          "id": "cute_objects_1",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_1.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Red Cube",
+          "packId": "cute_objects",
+          "tags": ["cube", "red", "cute", "happy", "smiling", "toy", "character", "glossy", "cute_objects", "objects"]
+        }
+      ],
+      "stickersCount": 2,
       "tags": ["widget", "homescreen", "aesthetic", "objects", "decor", "cute", "customization"]
     },
     {
@@ -11039,6 +11062,28 @@
   ],
   "stickers": [
     {
+      "category": "CUTE",
+      "createdAt": 1795940908527,
+      "id": "cute_objects_10",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_10.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Sparkling Diamond",
+      "packId": "cute_objects",
+      "tags": ["diamond", "gem", "cute", "sparkle", "pastel", "rainbow", "happy", "shiny", "cute_objects", "objects", "sparkling"]
+    },
+    {
+      "category": "CUTE",
+      "createdAt": 1795940878809,
+      "id": "cute_objects_1",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_1.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Red Cube",
+      "packId": "cute_objects",
+      "tags": ["cube", "red", "cute", "happy", "smiling", "toy", "character", "glossy", "cute_objects", "objects"]
+    },
+    {
       "category": "ANIMAL",
       "createdAt": 1795938628267,
       "id": "cottagecore_9",
@@ -21930,6 +21975,6 @@
     }
   ],
   "totalPacks": 52,
-  "totalStickers": 990,
+  "totalStickers": 992,
   "version": 1
 }
