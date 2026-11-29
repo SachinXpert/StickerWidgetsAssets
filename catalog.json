@@ -1,6 +1,6 @@
 {
-  "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795937919119,
+  "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
+  "lastUpdated": 1795938047851,
   "packs": [
     {
       "category": "OBJECTS",
@@ -11,8 +11,174 @@
       "isFeatured": false,
       "isPremium": false,
       "name": "Chrome Shapes",
-      "stickers": [],
-      "stickersCount": 0,
+      "stickers": [
+        {
+          "category": "CUTE",
+          "createdAt": 1795938047170,
+          "id": "chrome_shapes_9",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_9.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Bow",
+          "packId": "chrome_shapes",
+          "tags": ["bow", "holographic", "shiny", "blue", "metallic", "fashion", "cute", "rainbow", "chrome_shapes", "chrome", "shapes"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795938040286,
+          "id": "chrome_shapes_8",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_8.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Cosmic Sphere",
+          "packId": "chrome_shapes",
+          "tags": ["planet", "orbit", "rainbow", "chrome", "futuristic", "sphere", "colorful", "metallic", "chrome_shapes", "space", "shapes", "cosmic"]
+        },
+        {
+          "category": "CUTE",
+          "createdAt": 1795938035341,
+          "id": "chrome_shapes_7",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_7.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Bear",
+          "packId": "chrome_shapes",
+          "tags": ["bear", "glossy", "blue", "rainbow", "shiny", "cute", "glass", "chrome_shapes", "chrome", "shapes", "holographic"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795938030679,
+          "id": "chrome_shapes_6",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_6.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Planet",
+          "packId": "chrome_shapes",
+          "tags": ["planet", "saturn", "space", "holographic", "glossy", "blue", "rainbow", "astronomy", "chrome_shapes", "chrome", "shapes"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795938025250,
+          "id": "chrome_shapes_5",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_5.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Butterfly",
+          "packId": "chrome_shapes",
+          "tags": ["butterfly", "holographic", "shiny", "colorful", "insect", "glossy", "neon", "magic", "chrome_shapes", "nature", "chrome", "shapes"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795938018852,
+          "id": "chrome_shapes_4",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_4.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Crown",
+          "packId": "chrome_shapes",
+          "tags": ["crown", "royal", "holographic", "glossy", "blue", "colorful", "shiny", "chrome_shapes", "objects", "chrome", "shapes"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795938013722,
+          "id": "chrome_shapes_3",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_3.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Shiny Blue Star",
+          "packId": "chrome_shapes",
+          "tags": ["star", "blue", "glossy", "shiny", "space", "rainbow", "bright", "metallic", "chrome_shapes", "chrome", "shapes"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795938008609,
+          "id": "chrome_shapes_2",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_2.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Diamond",
+          "packId": "chrome_shapes",
+          "tags": ["diamond", "gem", "crystal", "blue", "purple", "shiny", "luxury", "sparkling", "chrome_shapes", "objects", "chrome", "shapes", "holographic"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795937999639,
+          "id": "chrome_shapes_15",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_15.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Skull",
+          "packId": "chrome_shapes",
+          "tags": ["skull", "holographic", "metallic", "glossy", "blue", "purple", "scary", "art", "chrome_shapes", "objects", "chrome", "shapes"]
+        },
+        {
+          "category": "GAMES",
+          "createdAt": 1795937988612,
+          "id": "chrome_shapes_14",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_14.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Gamepad",
+          "packId": "chrome_shapes",
+          "tags": ["controller", "gaming", "holographic", "blue", "shiny", "modern", "joystick", "chrome_shapes", "games", "chrome", "shapes", "gamepad"]
+        },
+        {
+          "category": "MUSIC",
+          "createdAt": 1795937978840,
+          "id": "chrome_shapes_13",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_13.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Neon Headphones",
+          "packId": "chrome_shapes",
+          "tags": ["headphones", "music", "audio", "neon", "glossy", "colorful", "cyberpunk", "chrome_shapes", "chrome", "shapes"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795937973275,
+          "id": "chrome_shapes_12",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_12.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Rose",
+          "packId": "chrome_shapes",
+          "tags": ["rose", "flower", "holographic", "glossy", "blue", "purple", "elegant", "shiny", "chrome_shapes", "nature", "chrome", "shapes"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795937967813,
+          "id": "chrome_shapes_11",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_11.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Star",
+          "packId": "chrome_shapes",
+          "tags": ["star", "holographic", "glossy", "blue", "pink", "shiny", "celestial", "metallic", "chrome_shapes", "space", "chrome", "shapes"]
+        },
+        {
+          "category": "ART",
+          "createdAt": 1795937960612,
+          "id": "chrome_shapes_10",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_10.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Melting Holographic Heart",
+          "packId": "chrome_shapes",
+          "tags": ["heart", "melting", "holographic", "dripping", "glossy", "blue", "rainbow", "love", "chrome_shapes", "art", "chrome", "shapes"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795937954672,
+          "id": "chrome_shapes_1",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_1.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Holographic Heart",
+          "packId": "chrome_shapes",
+          "tags": ["heart", "glossy", "holographic", "shiny", "love", "blue", "rainbow", "metallic", "chrome_shapes", "objects", "chrome", "shapes"]
+        }
+      ],
+      "stickersCount": 15,
       "tags": ["widget", "homescreen", "chrome", "shapes", "aesthetic", "decor", "customization"]
     },
     {
@@ -10615,6 +10781,171 @@
   ],
   "stickers": [
     {
+      "category": "CUTE",
+      "createdAt": 1795938047170,
+      "id": "chrome_shapes_9",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_9.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Bow",
+      "packId": "chrome_shapes",
+      "tags": ["bow", "holographic", "shiny", "blue", "metallic", "fashion", "cute", "rainbow", "chrome_shapes", "chrome", "shapes"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795938040286,
+      "id": "chrome_shapes_8",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_8.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Cosmic Sphere",
+      "packId": "chrome_shapes",
+      "tags": ["planet", "orbit", "rainbow", "chrome", "futuristic", "sphere", "colorful", "metallic", "chrome_shapes", "space", "shapes", "cosmic"]
+    },
+    {
+      "category": "CUTE",
+      "createdAt": 1795938035341,
+      "id": "chrome_shapes_7",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_7.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Bear",
+      "packId": "chrome_shapes",
+      "tags": ["bear", "glossy", "blue", "rainbow", "shiny", "cute", "glass", "chrome_shapes", "chrome", "shapes", "holographic"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795938030679,
+      "id": "chrome_shapes_6",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_6.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Planet",
+      "packId": "chrome_shapes",
+      "tags": ["planet", "saturn", "space", "holographic", "glossy", "blue", "rainbow", "astronomy", "chrome_shapes", "chrome", "shapes"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795938025250,
+      "id": "chrome_shapes_5",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_5.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Butterfly",
+      "packId": "chrome_shapes",
+      "tags": ["butterfly", "holographic", "shiny", "colorful", "insect", "glossy", "neon", "magic", "chrome_shapes", "nature", "chrome", "shapes"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795938018852,
+      "id": "chrome_shapes_4",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_4.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Crown",
+      "packId": "chrome_shapes",
+      "tags": ["crown", "royal", "holographic", "glossy", "blue", "colorful", "shiny", "chrome_shapes", "objects", "chrome", "shapes"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795938013722,
+      "id": "chrome_shapes_3",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_3.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Shiny Blue Star",
+      "packId": "chrome_shapes",
+      "tags": ["star", "blue", "glossy", "shiny", "space", "rainbow", "bright", "metallic", "chrome_shapes", "chrome", "shapes"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795938008609,
+      "id": "chrome_shapes_2",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_2.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Diamond",
+      "packId": "chrome_shapes",
+      "tags": ["diamond", "gem", "crystal", "blue", "purple", "shiny", "luxury", "sparkling", "chrome_shapes", "objects", "chrome", "shapes", "holographic"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795937999639,
+      "id": "chrome_shapes_15",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_15.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Skull",
+      "packId": "chrome_shapes",
+      "tags": ["skull", "holographic", "metallic", "glossy", "blue", "purple", "scary", "art", "chrome_shapes", "objects", "chrome", "shapes"]
+    },
+    {
+      "category": "GAMES",
+      "createdAt": 1795937988612,
+      "id": "chrome_shapes_14",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_14.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Gamepad",
+      "packId": "chrome_shapes",
+      "tags": ["controller", "gaming", "holographic", "blue", "shiny", "modern", "joystick", "chrome_shapes", "games", "chrome", "shapes", "gamepad"]
+    },
+    {
+      "category": "MUSIC",
+      "createdAt": 1795937978840,
+      "id": "chrome_shapes_13",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_13.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Neon Headphones",
+      "packId": "chrome_shapes",
+      "tags": ["headphones", "music", "audio", "neon", "glossy", "colorful", "cyberpunk", "chrome_shapes", "chrome", "shapes"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795937973275,
+      "id": "chrome_shapes_12",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_12.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Rose",
+      "packId": "chrome_shapes",
+      "tags": ["rose", "flower", "holographic", "glossy", "blue", "purple", "elegant", "shiny", "chrome_shapes", "nature", "chrome", "shapes"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795937967813,
+      "id": "chrome_shapes_11",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_11.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Star",
+      "packId": "chrome_shapes",
+      "tags": ["star", "holographic", "glossy", "blue", "pink", "shiny", "celestial", "metallic", "chrome_shapes", "space", "chrome", "shapes"]
+    },
+    {
+      "category": "ART",
+      "createdAt": 1795937960612,
+      "id": "chrome_shapes_10",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_10.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Melting Holographic Heart",
+      "packId": "chrome_shapes",
+      "tags": ["heart", "melting", "holographic", "dripping", "glossy", "blue", "rainbow", "love", "chrome_shapes", "art", "chrome", "shapes"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795937954672,
+      "id": "chrome_shapes_1",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/chrome_shapes/chrome_shapes_1.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Holographic Heart",
+      "packId": "chrome_shapes",
+      "tags": ["heart", "glossy", "holographic", "shiny", "love", "blue", "rainbow", "metallic", "chrome_shapes", "objects", "chrome", "shapes"]
+    },
+    {
       "category": "SUPERHEROS",
       "createdAt": 1795936629650,
       "id": "hulk_9",
@@ -21110,6 +21441,6 @@
     }
   ],
   "totalPacks": 50,
-  "totalStickers": 954,
+  "totalStickers": 969,
   "version": 1
 }
