@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941383517,
+  "lastUpdated": 1795941398452,
   "packs": [
     {
       "category": "OBJECTS",
@@ -10325,7 +10325,7 @@
           "createdAt": 1792397916634,
           "id": "cars_10",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cars/cars_10.png",
-          "isFeatured": true,
+          "isFeatured": false,
           "isPremium": true,
           "name": "Orange Supercar",
           "packId": "cars",
@@ -21351,7 +21351,7 @@
       "createdAt": 1792397916634,
       "id": "cars_10",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cars/cars_10.png",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": true,
       "name": "Orange Supercar",
       "packId": "cars",
