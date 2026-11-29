@@ -1,6 +1,6 @@
 {
   "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936293951,
+  "lastUpdated": 1795936340152,
   "packs": [
     {
       "category": "SUPERHEROS",
@@ -17,7 +17,7 @@
     },
     {
       "category": "OBJECTS",
-      "coverUrl": "",
+      "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_2.png",
       "createdAt": 1795934268952,
       "description": "Transform your phone display with futuristic liquid chrome home screen widgets.",
       "id": "liquid_chrome",
