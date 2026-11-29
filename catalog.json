@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941544950,
+  "lastUpdated": 1795941567257,
   "packs": [
     {
       "category": "OBJECTS",
@@ -9331,7 +9331,7 @@
           "createdAt": 1792588595788,
           "id": "goku_12",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/goku/goku_12.png",
-          "isFeatured": true,
+          "isFeatured": false,
           "isPremium": false,
           "name": "Super Saiyan Goku",
           "packId": "goku",
@@ -20306,7 +20306,7 @@
       "createdAt": 1792588595788,
       "id": "goku_12",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/goku/goku_12.png",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": false,
       "name": "Super Saiyan Goku",
       "packId": "goku",
