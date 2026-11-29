@@ -1,6 +1,6 @@
 {
   "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936340152,
+  "lastUpdated": 1795936437178,
   "packs": [
     {
       "category": "SUPERHEROS",
@@ -11,8 +11,20 @@
       "isFeatured": false,
       "isPremium": false,
       "name": "Hulk",
-      "stickers": [],
-      "stickersCount": 0,
+      "stickers": [
+        {
+          "category": "SUPERHEROS",
+          "createdAt": 1795936436217,
+          "id": "hulk_1",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_1.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Angry Hulk Smash",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "hero", "green", "angry", "strong", "smash", "comic", "superheros"]
+        }
+      ],
+      "stickersCount": 1,
       "tags": ["widget", "homescreen", "aesthetic", "hulk", "superhero", "decor", "personalization"]
     },
     {
@@ -10348,6 +10360,17 @@
   ],
   "stickers": [
     {
+      "category": "SUPERHEROS",
+      "createdAt": 1795936436217,
+      "id": "hulk_1",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_1.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Angry Hulk Smash",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "hero", "green", "angry", "strong", "smash", "comic", "superheros"]
+    },
+    {
       "category": "OBJECTS",
       "createdAt": 1795936048527,
       "id": "liquid_chrome_5",
@@ -20590,6 +20613,6 @@
     }
   ],
   "totalPacks": 49,
-  "totalStickers": 931,
+  "totalStickers": 932,
   "version": 1
 }
