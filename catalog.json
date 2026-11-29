@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795940909161,
+  "lastUpdated": 1795940920086,
   "packs": [
     {
       "category": "OBJECTS",
@@ -12,6 +12,17 @@
       "isPremium": false,
       "name": "Cute Objects",
       "stickers": [
+        {
+          "category": "SPACE",
+          "createdAt": 1795940919336,
+          "id": "cute_objects_11",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_11.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Sleeping Moon",
+          "packId": "cute_objects",
+          "tags": ["moon", "sleepy", "cute", "yellow", "night", "peaceful", "smiling", "cute_objects", "space", "objects", "sleeping"]
+        },
         {
           "category": "CUTE",
           "createdAt": 1795940908527,
@@ -35,7 +46,7 @@
           "tags": ["cube", "red", "cute", "happy", "smiling", "toy", "character", "glossy", "cute_objects", "objects"]
         }
       ],
-      "stickersCount": 2,
+      "stickersCount": 3,
       "tags": ["widget", "homescreen", "aesthetic", "objects", "decor", "cute", "customization"]
     },
     {
@@ -11062,6 +11073,17 @@
   ],
   "stickers": [
     {
+      "category": "SPACE",
+      "createdAt": 1795940919336,
+      "id": "cute_objects_11",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_11.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Sleeping Moon",
+      "packId": "cute_objects",
+      "tags": ["moon", "sleepy", "cute", "yellow", "night", "peaceful", "smiling", "cute_objects", "space", "objects", "sleeping"]
+    },
+    {
       "category": "CUTE",
       "createdAt": 1795940908527,
       "id": "cute_objects_10",
@@ -21975,6 +21997,6 @@
     }
   ],
   "totalPacks": 52,
-  "totalStickers": 992,
+  "totalStickers": 993,
   "version": 1
 }
