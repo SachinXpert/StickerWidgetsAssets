@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795937887466,
+  "lastUpdated": 1795937919119,
   "packs": [
     {
       "category": "OBJECTS",
@@ -17,7 +17,7 @@
     },
     {
       "category": "SUPERHEROS",
-      "coverUrl": "",
+      "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_15.png",
       "createdAt": 1795936292889,
       "description": "Unleash ultimate superhero power on your aesthetic home screen widgets today.",
       "id": "hulk",
