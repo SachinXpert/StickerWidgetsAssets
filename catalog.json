@@ -1,7 +1,20 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795938629322,
+  "lastUpdated": 1795940730525,
   "packs": [
+    {
+      "category": "OBJECTS",
+      "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_7.png",
+      "createdAt": 1795940729339,
+      "description": "Transform your phone display with adorable aesthetic home screen widgets.",
+      "id": "cute_objects",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Cute Objects",
+      "stickers": [],
+      "stickersCount": 0,
+      "tags": ["widget", "homescreen", "aesthetic", "objects", "decor", "cute", "customization"]
+    },
     {
       "category": "OBJECTS",
       "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cottagecore/cottagecore_12.png",
@@ -21916,7 +21929,7 @@
       "tags": ["cat", "cute", "happy", "wave", "white"]
     }
   ],
-  "totalPacks": 51,
+  "totalPacks": 52,
   "totalStickers": 990,
   "version": 1
 }
