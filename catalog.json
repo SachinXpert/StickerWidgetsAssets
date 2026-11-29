@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941007208,
+  "lastUpdated": 1795941204874,
   "packs": [
     {
       "category": "OBJECTS",
@@ -2122,7 +2122,7 @@
       "createdAt": 1794723811883,
       "description": "Transform your phone screen with dynamic superhero sticker widget designs.",
       "id": "spiderman",
-      "isFeatured": false,
+      "isFeatured": true,
       "isPremium": false,
       "name": "Spiderman",
       "stickers": [
@@ -9614,7 +9614,7 @@
       "createdAt": 1792585452173,
       "description": "Unleash your inner ninja with these epic Naruto stickers!",
       "id": "naruto",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": false,
       "name": "Naruto",
       "stickers": [
