@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941363532,
+  "lastUpdated": 1795941383517,
   "packs": [
     {
       "category": "OBJECTS",
@@ -11049,7 +11049,7 @@
           "createdAt": 1792230476463,
           "id": "cute_cats_10",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_cats/cute_cats_10.png",
-          "isFeatured": true,
+          "isFeatured": false,
           "isPremium": true,
           "name": "Music Headphones Cat",
           "packId": "cute_cats",
@@ -22066,7 +22066,7 @@
       "createdAt": 1792230476463,
       "id": "cute_cats_10",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_cats/cute_cats_10.png",
-      "isFeatured": true,
+      "isFeatured": false,
       "isPremium": true,
       "name": "Music Headphones Cat",
       "packId": "cute_cats",
