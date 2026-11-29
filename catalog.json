@@ -1,6 +1,6 @@
 {
   "categories": ["SUPERHEROS", "OBJECTS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795936437178,
+  "lastUpdated": 1795936454823,
   "packs": [
     {
       "category": "SUPERHEROS",
@@ -14,6 +14,17 @@
       "stickers": [
         {
           "category": "SUPERHEROS",
+          "createdAt": 1795936454154,
+          "id": "hulk_10",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_10.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Hulk Back Pose",
+          "packId": "hulk",
+          "tags": ["hulk", "marvel", "muscular", "green", "hero", "strong", "comics", "superheros", "back", "pose"]
+        },
+        {
+          "category": "SUPERHEROS",
           "createdAt": 1795936436217,
           "id": "hulk_1",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_1.png",
@@ -24,7 +35,7 @@
           "tags": ["hulk", "marvel", "hero", "green", "angry", "strong", "smash", "comic", "superheros"]
         }
       ],
-      "stickersCount": 1,
+      "stickersCount": 2,
       "tags": ["widget", "homescreen", "aesthetic", "hulk", "superhero", "decor", "personalization"]
     },
     {
@@ -10361,6 +10372,17 @@
   "stickers": [
     {
       "category": "SUPERHEROS",
+      "createdAt": 1795936454154,
+      "id": "hulk_10",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_10.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Hulk Back Pose",
+      "packId": "hulk",
+      "tags": ["hulk", "marvel", "muscular", "green", "hero", "strong", "comics", "superheros", "back", "pose"]
+    },
+    {
+      "category": "SUPERHEROS",
       "createdAt": 1795936436217,
       "id": "hulk_1",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/hulk/hulk_1.png",
@@ -20613,6 +20635,6 @@
     }
   ],
   "totalPacks": 49,
-  "totalStickers": 932,
+  "totalStickers": 933,
   "version": 1
 }
