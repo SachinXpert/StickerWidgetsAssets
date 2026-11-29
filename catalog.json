@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795940920086,
+  "lastUpdated": 1795940937150,
   "packs": [
     {
       "category": "OBJECTS",
@@ -12,6 +12,17 @@
       "isPremium": false,
       "name": "Cute Objects",
       "stickers": [
+        {
+          "category": "CUTE",
+          "createdAt": 1795940936450,
+          "id": "cute_objects_2",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_2.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Blue Ball Buddy",
+          "packId": "cute_objects",
+          "tags": ["blue", "ball", "cute", "happy", "character", "smile", "3d", "friendly", "cute_objects", "objects", "buddy"]
+        },
         {
           "category": "SPACE",
           "createdAt": 1795940919336,
@@ -46,7 +57,7 @@
           "tags": ["cube", "red", "cute", "happy", "smiling", "toy", "character", "glossy", "cute_objects", "objects"]
         }
       ],
-      "stickersCount": 3,
+      "stickersCount": 4,
       "tags": ["widget", "homescreen", "aesthetic", "objects", "decor", "cute", "customization"]
     },
     {
@@ -11073,6 +11084,17 @@
   ],
   "stickers": [
     {
+      "category": "CUTE",
+      "createdAt": 1795940936450,
+      "id": "cute_objects_2",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_2.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Blue Ball Buddy",
+      "packId": "cute_objects",
+      "tags": ["blue", "ball", "cute", "happy", "character", "smile", "3d", "friendly", "cute_objects", "objects", "buddy"]
+    },
+    {
       "category": "SPACE",
       "createdAt": 1795940919336,
       "id": "cute_objects_11",
@@ -21997,6 +22019,6 @@
     }
   ],
   "totalPacks": 52,
-  "totalStickers": 993,
+  "totalStickers": 994,
   "version": 1
 }
