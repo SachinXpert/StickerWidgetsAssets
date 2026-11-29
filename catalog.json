@@ -1,7 +1,20 @@
 {
   "categories": ["OBJECTS", "UNUSUAL", "SUPERHEROS", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "ART", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1794739648175,
+  "lastUpdated": 1795934270447,
   "packs": [
+    {
+      "category": "OBJECTS",
+      "coverUrl": "",
+      "createdAt": 1795934268952,
+      "description": "Transform your phone display with futuristic liquid chrome home screen widgets.",
+      "id": "liquid_chrome",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Liquid Chrome",
+      "stickers": [],
+      "stickersCount": 0,
+      "tags": ["widget", "homescreen", "aesthetic", "chrome", "futuristic", "decor", "customization"]
+    },
     {
       "category": "OBJECTS",
       "coverUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/3d_clay_objects/3d_clay_objects_13.png",
@@ -20122,7 +20135,7 @@
       "tags": ["cat", "cute", "happy", "wave", "white"]
     }
   ],
-  "totalPacks": 47,
+  "totalPacks": 48,
   "totalStickers": 911,
   "version": 1
 }
