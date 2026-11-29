@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795940937150,
+  "lastUpdated": 1795941007208,
   "packs": [
     {
       "category": "OBJECTS",
@@ -12,6 +12,83 @@
       "isPremium": false,
       "name": "Cute Objects",
       "stickers": [
+        {
+          "category": "CUTE",
+          "createdAt": 1795941006452,
+          "id": "cute_objects_9",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_9.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Rainbow Capsule",
+          "packId": "cute_objects",
+          "tags": ["rainbow", "pill", "capsule", "cute", "smile", "colorful", "happy", "3d", "cute_objects", "objects"]
+        },
+        {
+          "category": "CUTE",
+          "createdAt": 1795940993169,
+          "id": "cute_objects_8",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_8.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Purple Blob Friends",
+          "packId": "cute_objects",
+          "tags": ["purple", "blob", "friends", "cute", "smiling", "happy", "3d", "pink", "cute_objects", "objects"]
+        },
+        {
+          "category": "CUTE",
+          "createdAt": 1795940981017,
+          "id": "cute_objects_7",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_7.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Winking Pyramid",
+          "packId": "cute_objects",
+          "tags": ["pyramid", "blue", "cute", "happy", "winking", "shape", "object", "cheerful", "cute_objects", "objects"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795940976054,
+          "id": "cute_objects_6",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_6.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Party Cone",
+          "packId": "cute_objects",
+          "tags": ["cone", "party", "cute", "orange", "happy", "character", "cartoon", "smile", "cute_objects", "objects"]
+        },
+        {
+          "category": "CUTE",
+          "createdAt": 1795940969810,
+          "id": "cute_objects_5",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_5.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Pink Blob Friends",
+          "packId": "cute_objects",
+          "tags": ["pink", "cute", "blob", "happy", "friendly", "smiling", "3d", "cute_objects", "objects", "friends"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795940964614,
+          "id": "cute_objects_4",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_4.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Green Cylinder",
+          "packId": "cute_objects",
+          "tags": ["cylinder", "green", "cute", "happy", "face", "3d", "playful", "cute_objects", "objects"]
+        },
+        {
+          "category": "CUTE",
+          "createdAt": 1795940958935,
+          "id": "cute_objects_3",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_3.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Cute Pink Heart",
+          "packId": "cute_objects",
+          "tags": ["heart", "pink", "cute", "love", "sweet", "happy", "smiling", "3d", "cute_objects", "objects"]
+        },
         {
           "category": "CUTE",
           "createdAt": 1795940936450,
@@ -57,7 +134,7 @@
           "tags": ["cube", "red", "cute", "happy", "smiling", "toy", "character", "glossy", "cute_objects", "objects"]
         }
       ],
-      "stickersCount": 4,
+      "stickersCount": 11,
       "tags": ["widget", "homescreen", "aesthetic", "objects", "decor", "cute", "customization"]
     },
     {
@@ -11085,6 +11162,83 @@
   "stickers": [
     {
       "category": "CUTE",
+      "createdAt": 1795941006452,
+      "id": "cute_objects_9",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_9.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Rainbow Capsule",
+      "packId": "cute_objects",
+      "tags": ["rainbow", "pill", "capsule", "cute", "smile", "colorful", "happy", "3d", "cute_objects", "objects"]
+    },
+    {
+      "category": "CUTE",
+      "createdAt": 1795940993169,
+      "id": "cute_objects_8",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_8.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Purple Blob Friends",
+      "packId": "cute_objects",
+      "tags": ["purple", "blob", "friends", "cute", "smiling", "happy", "3d", "pink", "cute_objects", "objects"]
+    },
+    {
+      "category": "CUTE",
+      "createdAt": 1795940981017,
+      "id": "cute_objects_7",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_7.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Winking Pyramid",
+      "packId": "cute_objects",
+      "tags": ["pyramid", "blue", "cute", "happy", "winking", "shape", "object", "cheerful", "cute_objects", "objects"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795940976054,
+      "id": "cute_objects_6",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_6.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Party Cone",
+      "packId": "cute_objects",
+      "tags": ["cone", "party", "cute", "orange", "happy", "character", "cartoon", "smile", "cute_objects", "objects"]
+    },
+    {
+      "category": "CUTE",
+      "createdAt": 1795940969810,
+      "id": "cute_objects_5",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_5.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Pink Blob Friends",
+      "packId": "cute_objects",
+      "tags": ["pink", "cute", "blob", "happy", "friendly", "smiling", "3d", "cute_objects", "objects", "friends"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795940964614,
+      "id": "cute_objects_4",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_4.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Green Cylinder",
+      "packId": "cute_objects",
+      "tags": ["cylinder", "green", "cute", "happy", "face", "3d", "playful", "cute_objects", "objects"]
+    },
+    {
+      "category": "CUTE",
+      "createdAt": 1795940958935,
+      "id": "cute_objects_3",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_3.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Cute Pink Heart",
+      "packId": "cute_objects",
+      "tags": ["heart", "pink", "cute", "love", "sweet", "happy", "smiling", "3d", "cute_objects", "objects"]
+    },
+    {
+      "category": "CUTE",
       "createdAt": 1795940936450,
       "id": "cute_objects_2",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/cute_objects/cute_objects_2.png",
@@ -22019,6 +22173,6 @@
     }
   ],
   "totalPacks": 52,
-  "totalStickers": 994,
+  "totalStickers": 1001,
   "version": 1
 }
