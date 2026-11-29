@@ -1,6 +1,6 @@
 {
-  "categories": ["OBJECTS", "UNUSUAL", "SUPERHEROS", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "ART", "MUSIC", "TRAVEL"],
-  "lastUpdated": 1795934270447,
+  "categories": ["OBJECTS", "UNUSUAL", "SUPERHEROS", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "ART", "SPACE", "MUSIC", "TRAVEL"],
+  "lastUpdated": 1795936049315,
   "packs": [
     {
       "category": "OBJECTS",
@@ -11,8 +11,229 @@
       "isFeatured": false,
       "isPremium": false,
       "name": "Liquid Chrome",
-      "stickers": [],
-      "stickersCount": 0,
+      "stickers": [
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795936048527,
+          "id": "liquid_chrome_5",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_5.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Crown",
+          "packId": "liquid_chrome",
+          "tags": ["crown", "silver", "metal", "royalty", "shiny", "luxury", "king", "queen", "liquid_chrome", "objects", "liquid", "chrome"]
+        },
+        {
+          "category": "ART",
+          "createdAt": 1795936044306,
+          "id": "liquid_chrome_4",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_4.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Liquid Cross",
+          "packId": "liquid_chrome",
+          "tags": ["liquid", "chrome", "silver", "glossy", "cross", "abstract", "metallic", "shiny", "liquid_chrome", "art"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795936039825,
+          "id": "liquid_chrome_3",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_3.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Chrome Saturn",
+          "packId": "liquid_chrome",
+          "tags": ["saturn", "planet", "chrome", "silver", "metallic", "space", "y2k", "shiny", "liquid_chrome", "liquid"]
+        },
+        {
+          "category": "ANIMAL",
+          "createdAt": 1795936028691,
+          "id": "liquid_chrome_24",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_24.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Paw Print",
+          "packId": "liquid_chrome",
+          "tags": ["paw", "print", "silver", "metallic", "chrome", "animal", "shiny", "liquid_chrome", "liquid"]
+        },
+        {
+          "category": "ART",
+          "createdAt": 1795936014210,
+          "id": "liquid_chrome_23",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_23.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Splash",
+          "packId": "liquid_chrome",
+          "tags": ["liquid", "silver", "chrome", "splash", "metallic", "abstract", "shiny", "liquid_chrome", "art"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795936005809,
+          "id": "liquid_chrome_22",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_22.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Metallic Arrow",
+          "packId": "liquid_chrome",
+          "tags": ["arrow", "metallic", "silver", "glossy", "direction", "chrome", "shiny", "liquid_chrome", "objects", "liquid"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795936000207,
+          "id": "liquid_chrome_21",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_21.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Sparkles",
+          "packId": "liquid_chrome",
+          "tags": ["sparkle", "star", "silver", "shine", "glitter", "magic", "glossy", "liquid_chrome", "space", "liquid", "chrome", "sparkles"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795935995451,
+          "id": "liquid_chrome_20",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_20.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Chrome Heart",
+          "packId": "liquid_chrome",
+          "tags": ["heart", "silver", "chrome", "metallic", "love", "shiny", "glossy", "fluid", "liquid_chrome", "objects", "liquid"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795935990708,
+          "id": "liquid_chrome_2",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_2.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Chrome Heart",
+          "packId": "liquid_chrome",
+          "tags": ["heart", "chrome", "silver", "metallic", "glossy", "love", "reflective", "liquid_chrome", "objects", "liquid"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795935985545,
+          "id": "liquid_chrome_19",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_19.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Star",
+          "packId": "liquid_chrome",
+          "tags": ["star", "silver", "metallic", "glossy", "shiny", "space", "object", "liquid_chrome", "liquid", "chrome"]
+        },
+        {
+          "category": "FOOD",
+          "createdAt": 1795935980372,
+          "id": "liquid_chrome_18",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_18.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Cherries",
+          "packId": "liquid_chrome",
+          "tags": ["cherry", "silver", "chrome", "metallic", "fruit", "shiny", "glossy", "liquid_chrome", "food", "liquid", "cherries"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795935974829,
+          "id": "liquid_chrome_17",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_17.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Star",
+          "packId": "liquid_chrome",
+          "tags": ["star", "silver", "metallic", "shiny", "glossy", "space", "sparkle", "chrome", "liquid_chrome", "liquid"]
+        },
+        {
+          "category": "ART",
+          "createdAt": 1795935965532,
+          "id": "liquid_chrome_16",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_16.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Spiral",
+          "packId": "liquid_chrome",
+          "tags": ["spiral", "silver", "metallic", "shiny", "abstract", "swirl", "liquid", "liquid_chrome", "art", "chrome"]
+        },
+        {
+          "category": "ART",
+          "createdAt": 1795935952045,
+          "id": "liquid_chrome_15",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_15.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Liquid Metal Blob",
+          "packId": "liquid_chrome",
+          "tags": ["liquid", "metal", "blob", "silver", "glossy", "chrome", "abstract", "fluid", "liquid_chrome", "art"]
+        },
+        {
+          "category": "NATURE",
+          "createdAt": 1795935943584,
+          "id": "liquid_chrome_14",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_14.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Liquid Metal Butterfly",
+          "packId": "liquid_chrome",
+          "tags": ["butterfly", "silver", "chrome", "metallic", "liquid", "glossy", "abstract", "insect", "liquid_chrome", "nature", "metal"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795935938405,
+          "id": "liquid_chrome_13",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_13.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Chrome Ring",
+          "packId": "liquid_chrome",
+          "tags": ["ring", "chrome", "silver", "metallic", "glossy", "reflective", "abstract", "modern", "liquid_chrome", "objects", "liquid"]
+        },
+        {
+          "category": "ART",
+          "createdAt": 1795935933836,
+          "id": "liquid_chrome_12",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_12.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Liquid Silver Plus",
+          "packId": "liquid_chrome",
+          "tags": ["plus", "silver", "liquid", "chrome", "metallic", "glossy", "symbol", "modern", "liquid_chrome", "art"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795935928285,
+          "id": "liquid_chrome_11",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_11.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Play Button",
+          "packId": "liquid_chrome",
+          "tags": ["silver", "triangle", "metallic", "play", "button", "glossy", "chrome", "liquid_chrome", "objects", "liquid"]
+        },
+        {
+          "category": "OBJECTS",
+          "createdAt": 1795935923408,
+          "id": "liquid_chrome_10",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_10.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Chrome Letter X",
+          "packId": "liquid_chrome",
+          "tags": ["letter", "chrome", "silver", "glossy", "metallic", "alphabet", "liquid", "shiny", "liquid_chrome", "objects"]
+        },
+        {
+          "category": "SPACE",
+          "createdAt": 1795935917329,
+          "id": "liquid_chrome_1",
+          "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_1.png",
+          "isFeatured": false,
+          "isPremium": false,
+          "name": "Silver Sparkle",
+          "packId": "liquid_chrome",
+          "tags": ["star", "silver", "shiny", "metallic", "sparkle", "glitter", "night", "chrome", "liquid_chrome", "space", "liquid"]
+        }
+      ],
+      "stickersCount": 20,
       "tags": ["widget", "homescreen", "aesthetic", "chrome", "futuristic", "decor", "customization"]
     },
     {
@@ -10114,6 +10335,226 @@
   ],
   "stickers": [
     {
+      "category": "OBJECTS",
+      "createdAt": 1795936048527,
+      "id": "liquid_chrome_5",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_5.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Crown",
+      "packId": "liquid_chrome",
+      "tags": ["crown", "silver", "metal", "royalty", "shiny", "luxury", "king", "queen", "liquid_chrome", "objects", "liquid", "chrome"]
+    },
+    {
+      "category": "ART",
+      "createdAt": 1795936044306,
+      "id": "liquid_chrome_4",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_4.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Liquid Cross",
+      "packId": "liquid_chrome",
+      "tags": ["liquid", "chrome", "silver", "glossy", "cross", "abstract", "metallic", "shiny", "liquid_chrome", "art"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795936039825,
+      "id": "liquid_chrome_3",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_3.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Chrome Saturn",
+      "packId": "liquid_chrome",
+      "tags": ["saturn", "planet", "chrome", "silver", "metallic", "space", "y2k", "shiny", "liquid_chrome", "liquid"]
+    },
+    {
+      "category": "ANIMAL",
+      "createdAt": 1795936028691,
+      "id": "liquid_chrome_24",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_24.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Paw Print",
+      "packId": "liquid_chrome",
+      "tags": ["paw", "print", "silver", "metallic", "chrome", "animal", "shiny", "liquid_chrome", "liquid"]
+    },
+    {
+      "category": "ART",
+      "createdAt": 1795936014210,
+      "id": "liquid_chrome_23",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_23.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Splash",
+      "packId": "liquid_chrome",
+      "tags": ["liquid", "silver", "chrome", "splash", "metallic", "abstract", "shiny", "liquid_chrome", "art"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795936005809,
+      "id": "liquid_chrome_22",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_22.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Metallic Arrow",
+      "packId": "liquid_chrome",
+      "tags": ["arrow", "metallic", "silver", "glossy", "direction", "chrome", "shiny", "liquid_chrome", "objects", "liquid"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795936000207,
+      "id": "liquid_chrome_21",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_21.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Sparkles",
+      "packId": "liquid_chrome",
+      "tags": ["sparkle", "star", "silver", "shine", "glitter", "magic", "glossy", "liquid_chrome", "space", "liquid", "chrome", "sparkles"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795935995451,
+      "id": "liquid_chrome_20",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_20.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Chrome Heart",
+      "packId": "liquid_chrome",
+      "tags": ["heart", "silver", "chrome", "metallic", "love", "shiny", "glossy", "fluid", "liquid_chrome", "objects", "liquid"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795935990708,
+      "id": "liquid_chrome_2",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_2.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Chrome Heart",
+      "packId": "liquid_chrome",
+      "tags": ["heart", "chrome", "silver", "metallic", "glossy", "love", "reflective", "liquid_chrome", "objects", "liquid"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795935985545,
+      "id": "liquid_chrome_19",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_19.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Star",
+      "packId": "liquid_chrome",
+      "tags": ["star", "silver", "metallic", "glossy", "shiny", "space", "object", "liquid_chrome", "liquid", "chrome"]
+    },
+    {
+      "category": "FOOD",
+      "createdAt": 1795935980372,
+      "id": "liquid_chrome_18",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_18.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Cherries",
+      "packId": "liquid_chrome",
+      "tags": ["cherry", "silver", "chrome", "metallic", "fruit", "shiny", "glossy", "liquid_chrome", "food", "liquid", "cherries"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795935974829,
+      "id": "liquid_chrome_17",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_17.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Star",
+      "packId": "liquid_chrome",
+      "tags": ["star", "silver", "metallic", "shiny", "glossy", "space", "sparkle", "chrome", "liquid_chrome", "liquid"]
+    },
+    {
+      "category": "ART",
+      "createdAt": 1795935965532,
+      "id": "liquid_chrome_16",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_16.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Spiral",
+      "packId": "liquid_chrome",
+      "tags": ["spiral", "silver", "metallic", "shiny", "abstract", "swirl", "liquid", "liquid_chrome", "art", "chrome"]
+    },
+    {
+      "category": "ART",
+      "createdAt": 1795935952045,
+      "id": "liquid_chrome_15",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_15.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Liquid Metal Blob",
+      "packId": "liquid_chrome",
+      "tags": ["liquid", "metal", "blob", "silver", "glossy", "chrome", "abstract", "fluid", "liquid_chrome", "art"]
+    },
+    {
+      "category": "NATURE",
+      "createdAt": 1795935943584,
+      "id": "liquid_chrome_14",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_14.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Liquid Metal Butterfly",
+      "packId": "liquid_chrome",
+      "tags": ["butterfly", "silver", "chrome", "metallic", "liquid", "glossy", "abstract", "insect", "liquid_chrome", "nature", "metal"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795935938405,
+      "id": "liquid_chrome_13",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_13.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Chrome Ring",
+      "packId": "liquid_chrome",
+      "tags": ["ring", "chrome", "silver", "metallic", "glossy", "reflective", "abstract", "modern", "liquid_chrome", "objects", "liquid"]
+    },
+    {
+      "category": "ART",
+      "createdAt": 1795935933836,
+      "id": "liquid_chrome_12",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_12.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Liquid Silver Plus",
+      "packId": "liquid_chrome",
+      "tags": ["plus", "silver", "liquid", "chrome", "metallic", "glossy", "symbol", "modern", "liquid_chrome", "art"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795935928285,
+      "id": "liquid_chrome_11",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_11.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Play Button",
+      "packId": "liquid_chrome",
+      "tags": ["silver", "triangle", "metallic", "play", "button", "glossy", "chrome", "liquid_chrome", "objects", "liquid"]
+    },
+    {
+      "category": "OBJECTS",
+      "createdAt": 1795935923408,
+      "id": "liquid_chrome_10",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_10.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Chrome Letter X",
+      "packId": "liquid_chrome",
+      "tags": ["letter", "chrome", "silver", "glossy", "metallic", "alphabet", "liquid", "shiny", "liquid_chrome", "objects"]
+    },
+    {
+      "category": "SPACE",
+      "createdAt": 1795935917329,
+      "id": "liquid_chrome_1",
+      "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/liquid_chrome/liquid_chrome_1.png",
+      "isFeatured": false,
+      "isPremium": false,
+      "name": "Silver Sparkle",
+      "packId": "liquid_chrome",
+      "tags": ["star", "silver", "shiny", "metallic", "sparkle", "glitter", "night", "chrome", "liquid_chrome", "space", "liquid"]
+    },
+    {
       "category": "NATURE",
       "createdAt": 1794739472384,
       "id": "3d_clay_objects_9",
@@ -20136,6 +20577,6 @@
     }
   ],
   "totalPacks": 48,
-  "totalStickers": 911,
+  "totalStickers": 931,
   "version": 1
 }
