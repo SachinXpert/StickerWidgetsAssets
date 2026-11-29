@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941435905,
+  "lastUpdated": 1795941478381,
   "packs": [
     {
       "category": "OBJECTS",
@@ -3681,7 +3681,7 @@
           "createdAt": 1793871758883,
           "id": "pot_plants_1",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/pot_plants/pot_plants_1.png",
-          "isFeatured": false,
+          "isFeatured": true,
           "isPremium": true,
           "name": "Green Succulent",
           "packId": "pot_plants",
@@ -14641,7 +14641,7 @@
       "createdAt": 1793871758883,
       "id": "pot_plants_1",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/pot_plants/pot_plants_1.png",
-      "isFeatured": false,
+      "isFeatured": true,
       "isPremium": true,
       "name": "Green Succulent",
       "packId": "pot_plants",
