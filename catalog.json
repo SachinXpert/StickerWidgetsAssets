@@ -1,6 +1,6 @@
 {
   "categories": ["OBJECTS", "SUPERHEROS", "UNUSUAL", "NATURE", "SPORTS", "HISTORICAL", "AUTOMOTIVE", "ANIMAL", "CUTE", "WEAR", "TOOLS", "FOOD", "BRAND", "GAMES", "ANIME", "SPACE", "MUSIC", "ART", "TRAVEL"],
-  "lastUpdated": 1795941478381,
+  "lastUpdated": 1795941518581,
   "packs": [
     {
       "category": "OBJECTS",
@@ -2018,7 +2018,7 @@
           "createdAt": 1794736701457,
           "id": "pixel_art_17",
           "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/pixel_art/pixel_art_17.png",
-          "isFeatured": false,
+          "isFeatured": true,
           "isPremium": false,
           "name": "Diamond Sword",
           "packId": "pixel_art",
@@ -13068,7 +13068,7 @@
       "createdAt": 1794736701457,
       "id": "pixel_art_17",
       "imageUrl": "https://SachinXpert.github.io/StickerWidgetsAssets/packs/pixel_art/pixel_art_17.png",
-      "isFeatured": false,
+      "isFeatured": true,
       "isPremium": false,
       "name": "Diamond Sword",
       "packId": "pixel_art",
